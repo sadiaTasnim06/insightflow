@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+client/dist/
+server/dist/
+
+# Env files
+.env
+.env.local
+
+# OS / logs
+.DS_Store
+*.log
+
+# Tooling cache (recreated on build)
+.vite/
+*.tsbuildinfo
